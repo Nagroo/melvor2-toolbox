@@ -1,5 +1,3 @@
-Built from 1ccc326.
+Built from 17fcacf.
 
-Point updates and publishing at the renamed repo Nagroo/melvor2-toolbox
-
-Saved settings that still name Nagroo/melvor-toolbox move to the new name.
+Idle Simulator, search, quest crafting info, bank sort and layout, steady top bar, dashboard edit lock, clean-up
