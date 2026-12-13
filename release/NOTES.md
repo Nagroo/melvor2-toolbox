@@ -1,3 +1,3 @@
-Built from 97fea9f.
+Built from 64e2e6b.
 
-Mastery matches the game (ranks, points, equip tasks, game wording, task lists), correct pictures for shared names, Bonuses on one page, loadout tabs, Melvor 2 Toolbox name
+Zone effects and darkness on Combat Zones, passive hover text, text never leaves its box, Items boxes match, update popup, faster refresh, What's new shows only new lines
