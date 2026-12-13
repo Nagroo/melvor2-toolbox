@@ -1,3 +1,3 @@
-Built from 64e2e6b.
+Built from b2d16a4.
 
-Zone effects and darkness on Combat Zones, passive hover text, text never leaves its box, Items boxes match, update popup, faster refresh, What's new shows only new lines
+Astrology skill page, Bank and Quests open from the top bar, bank layout: upgrade materials with their gear and a Quests tab, centred update popup
