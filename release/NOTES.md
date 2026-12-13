@@ -1,3 +1,3 @@
-Built from 17fcacf.
+Built from 97fea9f.
 
-Idle Simulator, search, quest crafting info, bank sort and layout, steady top bar, dashboard edit lock, clean-up
+Mastery matches the game (ranks, points, equip tasks, game wording, task lists), correct pictures for shared names, Bonuses on one page, loadout tabs, Melvor 2 Toolbox name
