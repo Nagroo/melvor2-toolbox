@@ -1,5 +1,5 @@
-Built from b20f2e6.
+Built from 5776edb.
 
-Idle Simulator: best setup tries all three combat styles, never picks armour that is worse in every way, and is labelled Best Setup
+Right-click to-dos start at the number shown, and items you can't get yet offer the skill level they need
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
