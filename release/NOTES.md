@@ -1,5 +1,5 @@
-Built from 3035d5a.
+Built from 918fc36.
 
-Left-click any item to open its item page; to-do materials collapse and needed skill levels show as a bar
+Skill pages: click or right-click anywhere in a recipe's box for the item it makes
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
