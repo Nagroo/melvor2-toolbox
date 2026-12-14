@@ -1,19 +1,11 @@
-Built from 0bdc7da.
+Built from 3ee71db.
 
-Add alert settings: sound alarm, per-alert switches
+Add spoiler-free mode: hide what you haven't found or unlocked
 
-Settings now has an Alerts card with one row per alert (doing nothing,
-crops need water, crops ready, animal space free, animals out of food,
-your food almost gone) and three switches each: Sound, Flash the tab,
-Show on dashboard. Defaults keep today's behaviour; sound starts off.
+Settings > Spoiler-free mode (off by default) shows items, zones, enemies,
+recipes, spells, prayers, agility courses, constellations, shop entries,
+pets and quests you haven't reached as ??? and blocks opening them.
+Anything your level can make stays visible. Also adds What's new lines
+for this and the alert settings.
 
-An alert with Sound ticked rings like an alarm, every couple of seconds,
-until it is fixed or the player presses Silence on the new alarm bar. A
-silenced alert rings again if it gets worse or clears and comes back.
-Also adds mute-all and a volume slider, plus a test-sound button.
-"Doing nothing" now warns immediately.
-
-Saved in ui_state.alerts, so no server changes. The beeps are made in the
-page with Web Audio, so no sound files are added.
-
-Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
