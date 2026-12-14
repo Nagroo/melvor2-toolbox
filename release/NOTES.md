@@ -1,8 +1,8 @@
-Built from 290c778.
+Built from a71b18c.
 
-Spoiler-free mode: show every shop upgrade, like the game does
+Spoiler-free mode: name shop materials on hover
 
-Locked upgrades show in full with their costs and requirements. Materials
-you haven't found show on the shop cards but stay hidden elsewhere.
+Hovering a material you haven't found on a shop card now shows its name
+and details. It stays hidden on other pages.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
