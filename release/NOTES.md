@@ -1,5 +1,5 @@
-Built from fa4d903.
+Built from cad9510.
 
-Idle Simulator: weapons only use the attack styles they have in the game; Doing nothing alert waits 30 seconds
+Idle Simulator: Slayer XP and Slayer Coins goals, best masters, sortable monster list; old total XP, kills and least food goals removed
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
