@@ -1,11 +1,9 @@
-Built from 3ee71db.
+Built from 779d71d.
 
-Add spoiler-free mode: hide what you haven't found or unlocked
+Turn spoiler-free mode on by default
 
-Settings > Spoiler-free mode (off by default) shows items, zones, enemies,
-recipes, spells, prayers, agility courses, constellations, shop entries,
-pets and quests you haven't reached as ??? and blocks opening them.
-Anything your level can make stays visible. Also adds What's new lines
-for this and the alert settings.
+On for everyone who hasn't switched it off in Settings. Settings, the
+XP table and the "looking for your save" pages stay reachable before a
+save is loaded, and one list failing to load no longer holds up every page.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
