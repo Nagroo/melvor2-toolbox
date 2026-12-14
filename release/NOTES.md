@@ -1,5 +1,5 @@
-Built from 03e7826.
+Built from 2740cdd.
 
-Idle Simulator: toolbelt, full fight rules and gear sets kept together; update button next to Refresh
+Idle Simulator: choose what best means (XP, a skill, gold, kills, food or a mix), search settings and slot locks
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
