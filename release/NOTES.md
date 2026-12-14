@@ -1,5 +1,5 @@
-Built from 6a6dbb3.
+Built from 90e838c.
 
-Dashboard cards have less empty space, open or collapsed; collapsed cards stay one size, just shorter
+Items page: a Back button that returns you to exactly where you were
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
