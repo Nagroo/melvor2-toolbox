@@ -1,9 +1,12 @@
-Built from 6090fb2.
+Built from 0507328.
 
-Dashboard: move cards any time, options are now in Settings
+Idle Simulator: boomerangs, ammo and weapon special attacks; drag dashboard cards from anywhere
 
-- Drag a card by its title without an edit mode; it saves right away
-- Cards, top bar, theme, spacing and layout resets are in Settings under Dashboard
-- Remove the Edit button and the old edit mode code
+- Thrown weapons fill the ammo slot, so equipped arrows or bolts no longer count
+- Bows and crossbows need ammo that fits; picking one switches to the best you own
+- Attacks follow the game's turn rules: 200% boomerang throw, then the return unless it kills
+- Weapon and spell special attacks count for the player
+- Results never show the previous setup's numbers while a fight is worked out
+- Dashboard cards can be dragged from anywhere on them
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
