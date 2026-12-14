@@ -1,5 +1,5 @@
-Built from ea9daae.
+Built from 6a6dbb3.
 
-Left menu collapses to icons; Refresh, updates and Settings move into a menu button; tab flashing is set only in the Alerts table
+Dashboard cards have less empty space, open or collapsed; collapsed cards stay one size, just shorter
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
