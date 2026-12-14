@@ -1,5 +1,5 @@
-Built from 24abc83.
+Built from 3035d5a.
 
-Bonuses: click gear, tools and potions to open their item page; XP bonuses you have are no longer left out
+Left-click any item to open its item page; to-do materials collapse and needed skill levels show as a bar
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
