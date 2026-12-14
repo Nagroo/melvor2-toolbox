@@ -1,5 +1,5 @@
-Built from 5776edb.
+Built from 24abc83.
 
-Right-click to-dos start at the number shown, and items you can't get yet offer the skill level they need
+Bonuses: click gear, tools and potions to open their item page; XP bonuses you have are no longer left out
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
