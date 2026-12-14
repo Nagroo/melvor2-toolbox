@@ -1,5 +1,5 @@
-Built from 678bf47.
+Built from b20f2e6.
 
-Idle Simulator: best setup searches every monster you can reach for XP, gold and custom weights; small swaps that add up are found; clearer wording
+Idle Simulator: best setup tries all three combat styles, never picks armour that is worse in every way, and is labelled Best Setup
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
