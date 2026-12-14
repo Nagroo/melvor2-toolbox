@@ -1,5 +1,5 @@
-Built from cad9510.
+Built from 9aaafe6.
 
-Idle Simulator: Slayer XP and Slayer Coins goals, best masters, sortable monster list; old total XP, kills and least food goals removed
+Shop: one-off gear you have bought counts as purchased and is hidden; show the item's picture when the purchase has none
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
