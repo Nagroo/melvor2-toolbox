@@ -1,5 +1,5 @@
-Built from 2740cdd.
+Built from fa4d903.
 
-Idle Simulator: choose what best means (XP, a skill, gold, kills, food or a mix), search settings and slot locks
+Idle Simulator: weapons only use the attack styles they have in the game; Doing nothing alert waits 30 seconds
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
