@@ -1,5 +1,5 @@
-Built from 918fc36.
+Built from ea9daae.
 
-Skill pages: click or right-click anywhere in a recipe's box for the item it makes
+Left menu collapses to icons; Refresh, updates and Settings move into a menu button; tab flashing is set only in the Alerts table
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
