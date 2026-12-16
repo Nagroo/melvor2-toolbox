@@ -1,5 +1,5 @@
-Built from 8993d65.
+Built from fcf3ba3.
 
-Food warnings only for food you're actually eating; a Discord alert that flickers doesn't ping twice within 10 minutes
+Discord: "Doing nothing" waits 2 minutes (adjustable) so switching tasks doesn't ping you
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
