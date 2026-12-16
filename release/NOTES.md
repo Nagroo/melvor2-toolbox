@@ -1,5 +1,5 @@
-Built from f76c22f.
+Built from 43745ab.
 
-Alerts can go to Discord through a webhook, pinging only the player they're for; optional level-up and quest posts
+Discord: ticking an alert posts it right away if it's already happening
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
