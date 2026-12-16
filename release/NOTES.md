@@ -1,5 +1,5 @@
-Built from 78f8c6f.
+Built from eb2c45c.
 
-Mastery overview, stars, search and unlock bars; search items by stats; item stats, effects and consumables
+Dashboard starred tasks: show points, combine chained tasks into one row
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
