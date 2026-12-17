@@ -1,5 +1,5 @@
-Built from 4b4da16.
+Built from 4cee35d.
 
-Dashboard starred tasks: chain steps no longer flicker when the save updates
+Mastery Guild card: search and star any task, drag starred tasks into order; Mastery search skips undiscovered names
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
