@@ -1,5 +1,5 @@
-Built from e25be40.
+Built from f39217f.
 
-Food eating rate counts from when you started eating it, not the whole hour
+Crops ready skips plots with Auto Harvest on; read the farm plot's watered flag on its own
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
