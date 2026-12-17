@@ -1,5 +1,5 @@
-Built from e01c5c6.
+Built from 8c83500.
 
-Mastery page starred tasks: one row per chain, like the dashboard
+To-do skill goals show time to next level as well as to the goal
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
