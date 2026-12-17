@@ -1,5 +1,5 @@
-Built from 8c83500.
+Built from 70e7a43.
 
-To-do skill goals show time to next level as well as to the goal
+To-do: put the next-level and goal estimates on their own line so they don't run into the delete button
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
