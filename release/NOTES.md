@@ -1,5 +1,5 @@
-Built from 4cee35d.
+Built from 2439511.
 
-Mastery Guild card: search and star any task, drag starred tasks into order; Mastery search skips undiscovered names
+Mastery Guild card: drop the tasks-done count
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
