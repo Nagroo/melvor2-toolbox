@@ -1,5 +1,5 @@
-Built from 2439511.
+Built from e25be40.
 
-Mastery Guild card: drop the tasks-done count
+Food eating rate counts from when you started eating it, not the whole hour
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
