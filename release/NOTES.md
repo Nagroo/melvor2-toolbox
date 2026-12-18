@@ -1,5 +1,5 @@
-Built from a754920.
+Built from bf3450a.
 
-To-do plans nest each step under what it's made for (crossbow head and bowstring under the crossbow); older plans are redone once to match
+To-do plan steps that level you up show their level range (41 -> 44); a plan step's time sits under its bar
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
