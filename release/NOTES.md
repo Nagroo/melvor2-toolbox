@@ -1,5 +1,5 @@
-Built from 1cc678b.
+Built from 2eaf10c.
 
-To-do plan steps add up their time over every stretch of the plan; main items use the calculator's time each
+Right-click a Shop card to add that purchase to the to-do list (purchases with a plain skill picture offered the skill before)
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
