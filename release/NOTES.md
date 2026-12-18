@@ -1,3 +1,3 @@
-Built from 133deb9.
+Built from 71a7fd0.
 
-Calculator: step time is the item's own crafting time, next to the item on shared columns; click any material chip to open it; remove top-bar refresh timer
+To-do: calculator plans as one ordered group (gathering first, materials before what uses them), plan level steps show their range and can't be edited, times use your current action's real speed
