@@ -1,3 +1,5 @@
-Built from 2b583c2.
+Built from 75368d7.
 
-Patch notes only list Melvor 2 updates
+Updates clean up old exe copies: each one on its own, retried for a minute while the previous version closes
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
