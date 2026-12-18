@@ -1,5 +1,5 @@
-Built from c44e32d.
+Built from e1b256f.
 
-Mastery task list sorts by any column; Quickest first sorts by time left; to-do materials and purchases show their time; water alerts name the crops
+New alert: farm plots with nothing planted, by name (tab, dashboard, farm plots, Discord)
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
