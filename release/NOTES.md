@@ -1,5 +1,5 @@
-Built from 158413c.
+Built from 49919cc.
 
-To-do plan steps all count in the bank (fishing spots count their main catch), locked steps read the same with the unlock under the name, step times use your live XP rate
+Herblore timing follows the game (10 bottles a brew, one action each; category stage bonuses kept); recent item rates count from when each item started coming in
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
