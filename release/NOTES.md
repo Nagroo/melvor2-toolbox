@@ -1,5 +1,5 @@
-Built from c689192.
+Built from a1fa8bd.
 
-Patch notes page: tabs for Melvor Idle 2's updates and this app's own
+Game data reloads by itself when Steam updates Melvor 2 while the app is open
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
