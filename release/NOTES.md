@@ -1,3 +1,5 @@
-Built from 637f4d0.
+Built from 4871cbe.
 
-To-do plans: − / + and type-in level under the name, Fastest/Most gold switch, can't go below next level, steps keep their ids when re-planned, level times under the bar
+Weapon special attacks in full (hits, timing, max-hit share, on-hit effects), weapon type and hands at the top, food bonuses say while equipped; top bar watermark
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
