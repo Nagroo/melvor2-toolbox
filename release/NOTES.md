@@ -1,5 +1,3 @@
-Built from e1b256f.
+Built from 0262289.
 
-New alert: farm plots with nothing planted, by name (tab, dashboard, farm plots, Discord)
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Merge Sam's Mastery sorting, farm alerts and to-do material times
