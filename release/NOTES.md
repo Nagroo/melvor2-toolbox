@@ -1,5 +1,5 @@
-Built from bf3450a.
+Built from 928a554.
 
-To-do plan steps that level you up show their level range (41 -> 44); a plan step's time sits under its bar
+To-do plans look the same at every depth: nested rows indent as a whole, bars are one length, level steps use the green level tag
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
