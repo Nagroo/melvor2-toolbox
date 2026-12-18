@@ -1,5 +1,5 @@
-Built from 1b73cd1.
+Built from c44e32d.
 
-Timings follow the game's own rules (per-recipe bonuses, 60 ticks/s, skips, tree hits, shatters, thieving, hunting, farming, ranching, agility); many more Mastery tasks timed; AGENTS.md update checklist
+Mastery task list sorts by any column; Quickest first sorts by time left; to-do materials and purchases show their time; water alerts name the crops
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
