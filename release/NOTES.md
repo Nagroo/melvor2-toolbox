@@ -1,3 +1,5 @@
-Built from 0262289.
+Built from 41ceb2f.
 
-Merge Sam's Mastery sorting, farm alerts and to-do material times
+To-do list: combine materials across purchases and items; Shop search finds purchases by material
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
