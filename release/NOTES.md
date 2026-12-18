@@ -1,3 +1,3 @@
-Built from d86fa82.
+Built from b97c11e.
 
-To-do: plan level steps show time to their last level and fill by XP
+Remove the Refresh menu button
