@@ -1,5 +1,5 @@
-Built from 75368d7.
+Built from a754920.
 
-Updates clean up old exe copies: each one on its own, retried for a minute while the previous version closes
+To-do plans nest each step under what it's made for (crossbow head and bowstring under the crossbow); older plans are redone once to match
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
