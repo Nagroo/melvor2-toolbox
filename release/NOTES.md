@@ -1,3 +1,3 @@
-Built from 2990737.
+Built from 637f4d0.
 
-To-do: change a plan's target level and its steps are re-planned with the same settings
+To-do plans: − / + and type-in level under the name, Fastest/Most gold switch, can't go below next level, steps keep their ids when re-planned, level times under the bar
