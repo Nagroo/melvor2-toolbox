@@ -1,3 +1,3 @@
-Built from 2cac1bc.
+Built from 2b583c2.
 
-Move map info into Agility Unique Trails and item pages, remove Maps page, show missing levels on Current quest card
+Patch notes only list Melvor 2 updates
