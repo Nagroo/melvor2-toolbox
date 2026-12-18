@@ -1,3 +1,3 @@
-Built from b8848d8.
+Built from 2990737.
 
-To-do: locked rows say the unlock level, how many are in the bank and how many to make
+To-do: change a plan's target level and its steps are re-planned with the same settings
