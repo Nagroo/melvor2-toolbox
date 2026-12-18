@@ -1,3 +1,3 @@
-Built from 50ef8fb.
+Built from d86fa82.
 
-To-do: plan groups are locked; a recipe used in two stretches of a plan is one step
+To-do: plan level steps show time to their last level and fill by XP
