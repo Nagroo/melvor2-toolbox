@@ -1,5 +1,5 @@
-Built from c716ff5.
+Built from d9fe3a6.
 
-Drag shows a line where a to-do or starred mastery task will land; Shop leaves out Alpha-only purchases
+To-do: shop purchases, ranching enclosures and animals bring their costs (materials to make or get, gold when short); existing ones filled in once
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
