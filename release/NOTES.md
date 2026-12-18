@@ -1,5 +1,5 @@
-Built from 928a554.
+Built from c716ff5.
 
-To-do plans look the same at every depth: nested rows indent as a whole, bars are one length, level steps use the green level tag
+Drag shows a line where a to-do or starred mastery task will land; Shop leaves out Alpha-only purchases
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
