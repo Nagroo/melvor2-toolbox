@@ -1,5 +1,5 @@
-Built from 2eaf10c.
+Built from c689192.
 
-Right-click a Shop card to add that purchase to the to-do list (purchases with a plain skill picture offered the skill before)
+Patch notes page: tabs for Melvor Idle 2's updates and this app's own
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
