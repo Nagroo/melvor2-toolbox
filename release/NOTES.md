@@ -1,3 +1,3 @@
-Built from 0d1d3d0.
+Built from 133deb9.
 
-Skilling Calculator: fastest or most-gold plan to a target level with every bonus, toolbelt and potion tries, consumables that run out, bank first, spoiler-free, add to To-do; fishing/cooking/herblore timing; item text for food, weapons, sets, traps, bait, bones, compost
+Calculator: step time is the item's own crafting time, next to the item on shared columns; click any material chip to open it; remove top-bar refresh timer
