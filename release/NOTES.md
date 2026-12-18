@@ -1,5 +1,5 @@
-Built from 41ceb2f.
+Built from 56d7d91.
 
-To-do list: combine materials across purchases and items; Shop search finds purchases by material
+To-do materials follow the bank: live amounts, done no longer sticks, purchases never count the same materials twice
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
