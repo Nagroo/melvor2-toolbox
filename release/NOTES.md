@@ -1,5 +1,3 @@
-Built from 70e7a43.
+Built from 0d1d3d0.
 
-To-do: put the next-level and goal estimates on their own line so they don't run into the delete button
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Skilling Calculator: fastest or most-gold plan to a target level with every bonus, toolbelt and potion tries, consumables that run out, bank first, spoiler-free, add to To-do; fishing/cooking/herblore timing; item text for food, weapons, sets, traps, bait, bones, compost
