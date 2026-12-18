@@ -1,3 +1,3 @@
-Built from b97c11e.
+Built from b8848d8.
 
-Remove the Refresh menu button
+To-do: locked rows say the unlock level, how many are in the bank and how many to make
