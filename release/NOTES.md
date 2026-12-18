@@ -1,5 +1,5 @@
-Built from c37ea86.
+Built from 1b73cd1.
 
-Mastery: guild tasks and ranks priced in time (materials included), quickest-first sort, rank routes to the to-do list; rank to-dos count their points
+Timings follow the game's own rules (per-recipe bonuses, 60 ticks/s, skips, tree hits, shatters, thieving, hunting, farming, ranching, agility); many more Mastery tasks timed; AGENTS.md update checklist
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
