@@ -1,5 +1,5 @@
-Built from d9fe3a6.
+Built from 158413c.
 
-To-do: shop purchases, ranching enclosures and animals bring their costs (materials to make or get, gold when short); existing ones filled in once
+To-do plan steps all count in the bank (fishing spots count their main catch), locked steps read the same with the unlock under the name, step times use your live XP rate
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
