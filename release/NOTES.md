@@ -1,3 +1,3 @@
-Built from c3d094c.
+Built from 12bf2d6.
 
-Mastery rank to-do: materials for the crafts still to do, not for the whole bank target
+Skilling Calculator: used-up toolbelt items you don't own count as plentiful for trying out
