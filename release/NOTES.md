@@ -1,3 +1,3 @@
-Built from 11acce8.
+Built from 45b77ab.
 
-Calculator food: clearer labels
+Calculator: locked slots, fishing bait and priority fish, catch sums
