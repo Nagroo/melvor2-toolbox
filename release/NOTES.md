@@ -1,5 +1,5 @@
-Built from 1f3e980.
+Built from 60aeb34.
 
-Times left are worked out from the game's rules everywhere; to-do plans add up their steps; Recipe Calculator levels join up
+Recipe Calculator: always count the XP from making materials; setting removed
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
