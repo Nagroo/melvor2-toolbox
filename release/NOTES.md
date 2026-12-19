@@ -1,3 +1,3 @@
-Built from 45b77ab.
+Built from fe9795c.
 
-Calculator: locked slots, fishing bait and priority fish, catch sums
+Calculator: catch sum always adds up
