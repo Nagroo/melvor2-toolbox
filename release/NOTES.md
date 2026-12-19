@@ -1,3 +1,3 @@
-Built from 87e4c44.
+Built from d4a242e.
 
-Skilling Calculator: fishing spots list every fish they catch
+Skilling Calculator: catches add up across joined stretches
