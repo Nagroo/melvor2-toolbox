@@ -1,5 +1,5 @@
-Built from 24009e0.
+Built from 6ad1ca6.
 
-Dashboard shows what you are making; guild to-dos follow the task's count; Patch notes tab works on first click, older days fold up
+To-do list: Mastery tasks show points and missing materials, rank times count work once; update check every 10 minutes
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
