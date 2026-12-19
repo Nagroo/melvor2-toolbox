@@ -1,3 +1,3 @@
-Built from d4a242e.
+Built from 11acce8.
 
-Skilling Calculator: catches add up across joined stretches
+Calculator food: clearer labels
