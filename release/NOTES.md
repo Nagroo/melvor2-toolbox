@@ -1,3 +1,3 @@
-Built from 12bf2d6.
+Built from 87e4c44.
 
-Skilling Calculator: used-up toolbelt items you don't own count as plentiful for trying out
+Skilling Calculator: fishing spots list every fish they catch
