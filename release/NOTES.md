@@ -1,3 +1,5 @@
-Built from 7075ea1.
+Built from ad6dd4e.
 
-Timings checked against a simulation: hunting catch rounding, random waits, special pickaxes, chance over 1
+Recipe Calculator for Smithing; rates now count random events, gear sets, thieving distractions and heists, bonfire, flowers, special ranch animals and star knowledge
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
