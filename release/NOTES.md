@@ -1,5 +1,5 @@
-Built from ad6dd4e.
+Built from 4f3ffbe.
 
-Recipe Calculator for Smithing; rates now count random events, gear sets, thieving distractions and heists, bonfire, flowers, special ranch animals and star knowledge
+Skilling Calculator: Sacrificial Anvil switch for Smithing; top bar shows when Spoiler-free mode is on; test copy starts with it off
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
