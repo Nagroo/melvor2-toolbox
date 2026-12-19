@@ -1,5 +1,5 @@
-Built from 4f3ffbe.
+Built from 8da696b.
 
-Skilling Calculator: Sacrificial Anvil switch for Smithing; top bar shows when Spoiler-free mode is on; test copy starts with it off
+Recipe Calculator: each item shows the levels it takes you through
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
