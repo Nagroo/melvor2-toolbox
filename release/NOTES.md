@@ -1,5 +1,5 @@
-Built from 4428e0e.
+Built from 017263b.
 
-Mastery: suggested enemies now respect Ward, Armour, Slayer task and area rules
+Dashboard: food rate and run-out time always look back at least 10 minutes
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
