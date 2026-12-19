@@ -1,3 +1,3 @@
-Built from ea221ca.
+Built from c3d094c.
 
-Mastery rank to-do: items and materials sit under the rank like calculator plans
+Mastery rank to-do: materials for the crafts still to do, not for the whole bank target
