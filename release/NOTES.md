@@ -1,3 +1,3 @@
-Built from fe9795c.
+Built from 7075ea1.
 
-Calculator: catch sum always adds up
+Timings checked against a simulation: hunting catch rounding, random waits, special pickaxes, chance over 1
