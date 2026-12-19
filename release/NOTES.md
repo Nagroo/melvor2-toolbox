@@ -1,5 +1,5 @@
-Built from 8da696b.
+Built from 4428e0e.
 
-Recipe Calculator: each item shows the levels it takes you through
+Mastery: suggested enemies now respect Ward, Armour, Slayer task and area rules
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
