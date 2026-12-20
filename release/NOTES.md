@@ -1,3 +1,5 @@
-Built from 7927389.
+Built from 0b82a7d.
 
-Prayer: the Prayer card opens a page listing every prayer
+Times and XP are checked against the exact game version, with a notice when a game update changes it; hunting journal, XP table, ranch happiness and burning finds fixed
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
