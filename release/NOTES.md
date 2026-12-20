@@ -1,5 +1,5 @@
-Built from 0b82a7d.
+Built from 54a7456.
 
-Times and XP are checked against the exact game version, with a notice when a game update changes it; hunting journal, XP table, ranch happiness and burning finds fixed
+To-do list: plan steps that keep nothing show how many crafts are done and to go
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
