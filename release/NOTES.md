@@ -1,3 +1,3 @@
-Built from f0f65a2.
+Built from 7927389.
 
-Merge origin/main
+Prayer: the Prayer card opens a page listing every prayer
