@@ -1,5 +1,5 @@
-Built from b33fc9f.
+Built from f161f03.
 
-Skilling and Recipe Calculators are one page: anything, certain types or your own list, for every skill; plans count what unlocks on the way; find chances on a hit fixed
+To-do item done alert; Skilling Calculator steps name their item, plans count your bank when picking the quickest way, every farm plot counts
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
