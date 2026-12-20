@@ -1,5 +1,7 @@
-Built from 54a7456.
+Built from 1bab909.
 
-To-do list: plan steps that keep nothing show how many crafts are done and to go
+Sacrificial Anvil per plan step, sacrificed counts and level gains on every to-do step
+
+A late refresh can no longer undo a to-do change made while it was on its way.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
