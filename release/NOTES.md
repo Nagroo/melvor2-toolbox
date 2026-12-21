@@ -1,8 +1,9 @@
-Built from f41c5ed.
+Built from 30f3ca5.
 
-To-do list: amounts are set when something is added and stay as they are
+Training for a gathering level is done on one thing, shown as a step of its own
 
-The amount boxes are gone; the count is plain text. To change it, remove the
-to-do and add it again. A calculator plan's level picker is unchanged.
+The best thing you can gather now (most XP a second) is picked once, and the
+to-do gets a step for it: how many to get, its levels and its time, counting on
+from any earlier step of the same thing. The calculator list says "on X".
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
