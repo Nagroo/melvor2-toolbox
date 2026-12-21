@@ -1,3 +1,6 @@
-Built from f64504c.
+Built from bf8338b.
 
-To-do list: every progress bar is the same length
+Merge remote-tracking branch 'origin/main'
+
+# Conflicts:
+#	ui/app.js
