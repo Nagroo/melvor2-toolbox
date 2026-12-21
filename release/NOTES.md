@@ -1,6 +1,8 @@
-Built from bf8338b.
+Built from f41c5ed.
 
-Merge remote-tracking branch 'origin/main'
+To-do list: amounts are set when something is added and stay as they are
 
-# Conflicts:
-#	ui/app.js
+The amount boxes are gone; the count is plain text. To change it, remove the
+to-do and add it again. A calculator plan's level picker is unchanged.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
